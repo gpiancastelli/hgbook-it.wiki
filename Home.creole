@@ -4,7 +4,7 @@ This wiki describes the challenges faced and explains the choices made during th
 
 == Translating the Mercurial book ==
 
-"Mercurial: The Definitive Guide" is written in DocBook (coming from LaTeX, really) and uses a mixture of shell scripting, Python, and some graphic programs (Graphviz and Inkscape) to build itself in a readable form, e.g. HTML. In particular, the book features [[CodeExamples|live code examples]], which are a primary challenge for translators.
+"Mercurial: The Definitive Guide" is written in DocBook (coming from LaTeX, really) and uses a mixture of shell scripting, Python, and some graphic programs (Graphviz and Inkscape) to build itself in a readable form, e.g. HTML. In particular, the book features [[live code examples|CodeExamples]], which are a primary challenge for translators.
 
 Images are crafted in SVG, graphs are specified using the DOT format from Graphviz, all text-based. This is just... great. PNG is the target format which images and graphs are converted to, and also the preferred format for screenshots and icons throughout the book.
 
